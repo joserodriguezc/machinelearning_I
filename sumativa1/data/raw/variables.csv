@@ -1,0 +1,15 @@
+name,role,type,demographic,description,units,missing_values
+UID,ID,Integer,,,,no
+Product ID,ID,Categorical,,,,no
+Type,Feature,Categorical,,,,no
+Air temperature,Feature,Continuous,,,K,no
+Process temperature,Feature,Continuous,,,K,no
+Rotational speed,Feature,Integer,,,rpm,no
+Torque,Feature,Continuous,,,Nm,no
+Tool wear,Feature,Integer,,,min,no
+Machine failure,Target,Integer,,,,no
+TWF,Target,Integer,,,,no
+HDF,Target,Integer,,,,no
+PWF,Target,Integer,,,,no
+OSF,Target,Integer,,,,no
+RNF,Target,Integer,,,,no
