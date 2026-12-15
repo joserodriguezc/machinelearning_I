@@ -1,0 +1,6 @@
+Métrica,Línea base (regla constante),Uso en F3
+Exactitud (accuracy),"0,9660",Engañosa: alta sin detectar ninguna falla
+Exactitud balanceada,"0,5000",Promedia el recall de ambas clases
+Recall de fallas,"0,0000",Métrica principal de negocio
+F1 de fallas,"0,0000",Equilibra precisión y recall
+PR-AUC (precisión media),"0,0340",Métrica principal; su base es la prevalencia

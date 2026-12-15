@@ -1,0 +1,15 @@
+Columna,Rol,Justificación
+Type,Predictor (X),Condición de operación disponible antes del resultado
+Air temperature,Predictor (X),Condición de operación disponible antes del resultado
+Process temperature,Predictor (X),Condición de operación disponible antes del resultado
+Rotational speed,Predictor (X),Condición de operación disponible antes del resultado
+Torque,Predictor (X),Condición de operación disponible antes del resultado
+Tool wear,Predictor (X),Condición de operación disponible antes del resultado
+Machine failure,Objetivo (y),Etiqueta binaria observada
+UID,Excluida,Identificador: no generaliza a procesos nuevos
+Product ID,Excluida,Identificador: no generaliza a procesos nuevos
+TWF,Excluida,Fuga: se registra con la falla y la determina (Tabla 5.4)
+HDF,Excluida,Fuga: se registra con la falla y la determina (Tabla 5.4)
+PWF,Excluida,Fuga: se registra con la falla y la determina (Tabla 5.4)
+OSF,Excluida,Fuga: se registra con la falla y la determina (Tabla 5.4)
+RNF,Excluida,Fuga: se registra con la falla y la determina (Tabla 5.4)

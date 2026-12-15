@@ -1,0 +1,9 @@
+Subconjunto,Procesos,Fallas,Tasa de falla
+Completo,10000,339,"3,39 %"
+Entrenamiento (80 %),8000,271,"3,39 %"
+Prueba (20 %),2000,68,"3,40 %"
+Pliegue de validación 1,1600,54,"3,38 %"
+Pliegue de validación 2,1600,54,"3,38 %"
+Pliegue de validación 3,1600,54,"3,38 %"
+Pliegue de validación 4,1600,54,"3,38 %"
+Pliegue de validación 5,1600,55,"3,44 %"

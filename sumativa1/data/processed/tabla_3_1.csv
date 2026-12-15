@@ -1,0 +1,6 @@
+Etapa KDD,Propósito en el proyecto,Implementación en el notebook,Fase del proyecto
+1. Selección,"Fuente, variables y registros relevantes para la pregunta.","§4, §8.1",F1 (completa)
+2. Preprocesamiento,"Calidad, coherencia de etiquetas y detección de fuga.","§4.3, §5",F1 (diagnóstico) · F2
+3. Transformación,"Codificación, escalamiento y variables derivadas.",§8.2 (declarado),F2
+4. Minería (ML),Entrenamiento y selección de clasificadores supervisados.,§8.3 (partición y métricas),F3
+5. Interpretación / evaluación,Métricas para clases desbalanceadas e interpretación de errores por modo de falla.,§8.4 (línea base),F3 · F4

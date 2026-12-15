@@ -1,0 +1,6 @@
+Variable,Autocorrelación lag 1 (orden UID)
+Air temperature,0.9994
+Process temperature,0.9985
+Rotational speed,0.0077
+Torque,0.0054
+Tool wear,0.9306

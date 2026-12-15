@@ -1,0 +1,13 @@
+Id,Decisión,Motivo,Evidencia,Dónde se implementa
+D1,Usar AI4I 2020 desde UCI con ucimlrepo y congelar una copia con SHA-256,Reproducibilidad sin conexión y datos idénticos,Tabla 4.1,scripts/obtener_datos.py · data/raw/
+D2,"Gestionar el entorno con uv (Python 3.14, uv.lock)",Mismas versiones para todo el equipo,Tabla 1.1,pyproject.toml · uv.lock
+D3,Definir Machine failure como objetivo principal,Responde la pregunta analítica de forma directa,Tablas 5.1 y 6.1,"§2, §6"
+D4,"Excluir TWF, HDF, PWF, OSF y RNF de los predictores","Fuga: las reglas reproducen el 100 % de HDF, PWF y OSF",Tabla 5.4,§8.1
+D5,Excluir UID y Product ID,Identificadores sin valor predictivo generalizable,Tabla 4.3,§8.1
+D6,Clasificar el problema como supervisado de clasificación binaria,Etiqueta binaria observada; sin recompensa ni historial,Tabla 6.1,§6
+D7,"Descartar no supervisado, refuerzo y RUL como enfoque principal","No usan la etiqueta, no hay entorno o no hay historial",Tablas 7.2 y 7.3,§7
+D8,Partición estratificada 80/20 y validación cruzada estratificada de 5 pliegues (semilla 42),"Desbalance 28,5:1",Tabla 8.2,§8.3
+D9,Contrastar en F3 con una partición ordenada por UID,"Autocorrelación de 0,9994 (aire) y 0,93 (desgaste) según UID",Tabla 5.7; Figura 5.6,§5.4
+D10,Usar PR-AUC y recall de fallas como métricas principales; no usar la exactitud,"La regla constante logra 96,6 % de exactitud",Tabla 8.4,§8.4
+D11,Declarar el preprocesamiento en un Pipeline ajustado solo con entrenamiento,Evitar fuga en el escalamiento,Tabla 8.3,§8.2
+D12,Usar los modos de falla solo para interpretar errores (análisis multietiqueta),"Aportan explicación, no predicción",Tablas 5.2 y 7.3,"§7.3, §9"

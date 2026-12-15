@@ -1,0 +1,7 @@
+Criterio,Evidencia en los datos,Se cumple,Implicancia
+¿Existe una salida observada para cada registro?,`Machine failure` sin faltantes en 10.000 procesos,Sí,Permite aprender una función X → y: supervisado.
+¿La salida es categórica o continua?,"Valores observados: [0, 1]",Sí,"Binaria: clasificación, no regresión."
+¿Las clases están equilibradas?,"Positivos: 3,39 % (razón 28.5:1)",Sí,Desbalanceada: exige métricas y partición específicas.
+¿Los predictores están disponibles antes del resultado?,5 numéricas + Type medidas durante la operación; modos excluidos (Tabla 5.4),Sí,Se puede predecir sin fuga.
+"¿Hay acciones, un entorno y una señal de recompensa?",No hay variables de decisión ni recompensa; el registro es estático,No,No aplica el aprendizaje por refuerzo.
+¿Hay una unidad identificada y una etiqueta de vida útil para modelar degradación?,Product ID únicos: 10.000; sin id de máquina ni de herramienta,No,No: se descarta la regresión de vida útil remanente.

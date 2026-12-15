@@ -1,0 +1,6 @@
+Variable,Unidad,Mediana sin falla,Mediana con falla,Diferencia relativa
+Air temperature,K,300.0,301.6,"0,5 %"
+Process temperature,K,310.0,310.4,"0,1 %"
+Rotational speed,rpm,1507.0,1365.0,"-9,4 %"
+Torque,Nm,39.9,53.7,"34,6 %"
+Tool wear,min,107.0,165.0,"54,2 %"

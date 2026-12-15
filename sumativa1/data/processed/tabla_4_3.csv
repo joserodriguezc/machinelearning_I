@@ -1,0 +1,8 @@
+Dimensión,Comprobación,Resultado,Lectura
+Completitud,Valores faltantes en todo el conjunto,0,Sin imputación necesaria
+Unicidad,Filas duplicadas (todas las columnas),0,Sin duplicados
+Unicidad,Valores únicos de Product ID,10000,Cada proceso usa un producto distinto: no hay historial por máquina
+Unicidad,UID correlativo de 1 a 10.000,1,1 = sí; el orden de UID es temporal
+Validez,Valores negativos en variables físicas,0,Rangos plausibles
+Consistencia,Procesos con temperatura de proceso ≤ temperatura del aire,0,ΔT entre 7.6 y 12.1 K
+Consistencia,Letra de Product ID distinta de Type,0,Type es redundante con el prefijo de Product ID
