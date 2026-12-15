@@ -1,0 +1,2 @@
+# Datos congelados: se versionan byte a byte para que la huella SHA-256 no cambie
+sumativa1/data/raw/* -text
