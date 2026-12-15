@@ -1,6 +1,6 @@
 Etapa KDD,Función del modelo en la etapa,Evidencia en el notebook
 Selección,Exige separar X de y y usar solo información previa al resultado: se excluyen ids y modos de falla.,"Tablas 4.2, 5.4 y 8.1"
 Preprocesamiento,"Requiere datos completos, válidos y etiquetas coherentes; el desbalance obliga a estratificar.","Tablas 4.3, 5.3 y 8.2"
-Transformación,"Necesita entradas numéricas en escala comparable y variables que expresen la física de la falla (ΔT, potencia, desgaste × torque).",Tablas 5.4 y 8.3; Figura 5.4
+Transformación,"Necesita entradas numéricas en escala comparable y variables que expresen la física de la falla (ΔT, potencia, desgaste × torque).",Tablas 5.4 y 8.3; Figura 5.6
 Modelamiento (minería),Aprende la función X → P(falla) con validación cruzada estratificada; se compararán modelos lineales y de árboles.,§8.2–8.3 (Pipeline y StratifiedKFold)
 Interpretación / evaluación,"Sus salidas se evalúan con PR-AUC y recall frente a la línea base, y sus errores se explican con los modos de falla.",Tabla 8.4; Tabla 5.2

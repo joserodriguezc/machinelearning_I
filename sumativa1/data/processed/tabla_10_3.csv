@@ -1,11 +1,11 @@
 Apartado del informe,Sección del notebook,Artefacto en el repositorio (sumativa1/)
 II. Introducción y contextualización,§2.1–2.2,sumativa1/notebooks/F1_Definicion.ipynb
 III. Problemática y objetivos,§2.2–2.4; Tabla 3.1,sumativa1/notebooks/F1_Definicion.ipynb
-IV. Clasificación del tipo de aprendizaje,"§5, §6; Tablas 5.1–5.4 y 6.1",data/processed/tabla_6_1.csv
+IV. Clasificación del tipo de aprendizaje,"§5, §6; Tablas 5.1–5.4 y 6.1; Figura 6.1",data/processed/tabla_6_1.csv
 V. Machine Learning y KDD,"§3, §9; Figura 3.1, Tabla 9.1",figuras/fig_3_1.png · data/processed/tabla_9_1.csv
 VI. Notebook F1_Definicion.ipynb,§1–§11,sumativa1/notebooks/F1_Definicion.ipynb
-VII. Comparación de enfoques,§7; Tablas 7.1–7.3,data/processed/tabla_7_*.csv
+VII. Comparación de enfoques,§7; Tablas 7.1–7.3; Figura 7.1,data/processed/tabla_7_*.csv
 VIII. Documentación del proceso,§10; Tablas 10.1–10.3,Historial de commits de la rama feat/sumativa1
 IX. Conclusiones,§11; Tabla 11.1,sumativa1/README.md
-XI. Anexos,"Tablas 4.2, 5.2, 5.5–5.7, 8.2–8.3; Figuras 5.1–5.6",data/processed/ · figuras/
+XI. Anexos,"Tablas 4.2, 5.2, 5.5–5.8, 8.2–8.3; Figuras 5.1–5.8, 6.1 y 7.1",data/processed/ · figuras/
 Datos y entorno,"§1, §4; Tablas 1.1 y 4.1",data/raw/procedencia.json · pyproject.toml · uv.lock

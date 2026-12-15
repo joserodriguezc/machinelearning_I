@@ -1,6 +1,6 @@
 {
-  "comprobaciones_ok": 27,
-  "comprobaciones_total": 27,
+  "comprobaciones_ok": 36,
+  "comprobaciones_total": 36,
   "tablas": {
     "1.1": "Versiones del entorno de ejecución (fijadas en uv.lock).",
     "3.1": "Etapas del proceso KDD, su implementación en este notebook y la fase en que se completan.",
@@ -31,12 +31,16 @@
   },
   "figuras": {
     "3.1": "Flujo KDD del proyecto con la etapa de aprendizaje automático destacada (adaptado de Fayyad et al., 1996).",
-    "5.1": "La clase de interés (falla) representa el 3,39 % de los procesos.",
-    "5.2": "Frecuencia de cada modo de falla (un proceso puede tener más de un modo).",
-    "5.3": "Distribución de cada predictor según la clase (densidades normalizadas para comparar clases de distinto tamaño).",
-    "5.4": "Torque frente a velocidad: las fallas de potencia quedan fuera de la banda admisible y el resto se concentra en baja velocidad y alto torque.",
-    "5.5": "Correlaciones de Spearman entre predictores numéricos y la falla.",
-    "5.6": "La temperatura del aire sigue una caminata aleatoria a lo largo de UID: los registros tienen orden temporal."
+    "5.1": "La clase de interés (falla) representa el 3,39 % de los procesos: 28,5 procesos sin falla por cada falla.",
+    "5.2": "Combinaciones de modos de falla: 24 procesos con más de un modo, 9 fallas sin modo y 18 fallas aleatorias (RNF) que no activan la etiqueta.",
+    "5.3": "Distribución de cada predictor según la clase (densidades normalizadas; líneas punteadas = medianas).",
+    "5.4": "Tasa de falla por decil de cada predictor (mediana del decil en el eje x; barras = IC de Wilson al 95 %).",
+    "5.5": "Torque frente a velocidad: las fallas de potencia quedan fuera de la banda admisible y el resto se concentra en baja velocidad y alto torque.",
+    "5.6": "En las variables derivadas, cada modo queda separado por un umbral simple (naranja = procesos con el modo; azul = resto).",
+    "5.7": "Correlaciones de Spearman entre predictores numéricos y la falla.",
+    "5.8": "Orden temporal de los registros: la temperatura sigue una caminata aleatoria y la tasa de falla (ventana móvil de 500 procesos) varía a lo largo de UID.",
+    "6.1": "Árbol de decisión para clasificar el tipo de aprendizaje; el camino en naranja es el que siguen los datos de AI4I 2020.",
+    "7.1": "Las fallas no coinciden con los atípicos: una regla de anomalías omitiría la mayoría de las fallas y generaría más falsas alarmas que aciertos."
   },
   "cifras": {
     "n_filas": 10000,
@@ -75,15 +79,66 @@
       "M": 0.0277,
       "H": 0.0209
     },
+    "tasa_por_tramo": {
+      "Air temperature": {
+        "min": "1,5",
+        "max": "8,0"
+      },
+      "Process temperature": {
+        "min": "1,7",
+        "max": "5,5"
+      },
+      "Rotational speed": {
+        "min": "0,4",
+        "max": "16,5"
+      },
+      "Torque": {
+        "min": "0,2",
+        "max": "18,5"
+      },
+      "Tool wear": {
+        "min": "1,8",
+        "max": "12,9"
+      },
+      "Type": {
+        "min": "2,1",
+        "max": "3,9"
+      }
+    },
+    "tasa_max_tramo": {
+      "Air temperature": 8.0,
+      "Process temperature": 5.5,
+      "Rotational speed": 16.5,
+      "Torque": 18.5,
+      "Tool wear": 12.9,
+      "Type": 3.9
+    },
+    "tasa_min_tramo": {
+      "Air temperature": 1.5,
+      "Process temperature": 1.7,
+      "Rotational speed": 0.4,
+      "Torque": 0.2,
+      "Tool wear": 1.8,
+      "Type": 2.1
+    },
     "spearman_temp": 0.864,
     "spearman_vel_torque": -0.916,
     "autocorr_aire": 0.9994,
     "autocorr_desgaste": 0.9306,
+    "tasa_movil_max": 16.0,
+    "tasa_movil_min": 1.0,
+    "ventana_registros": 0.16,
+    "ventana_fallas": 0.4484,
+    "ventana_hdf": 114,
+    "ventana_dT": 8.699999999999989,
+    "fuera_dT": 10.199999999999989,
     "tipo_aprendizaje": "Supervisado · clasificación binaria desbalanceada",
     "fallas_no_atipicas": 0.7876,
     "atipicos_sin_falla": 0.0401,
     "n_atipicos": 459,
     "n_atipicos_falla": 72,
+    "falsas_alarmas": 387,
+    "fallas_omitidas": 267,
     "n_train": 8000,
     "n_test": 2000,
     "fallas_test": 68,

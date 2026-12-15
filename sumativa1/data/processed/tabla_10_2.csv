@@ -1,6 +1,6 @@
 Id,Cambio,Motivo,Decisión relacionada
 C1,Los modos de falla dejaron de considerarse objetivos o predictores y pasaron a uso interpretativo,UCI los publica como Target; la Tabla 5.4 mostró que son funciones de los predictores,"D4, D12"
-C2,Se agregó una verificación con partición ordenada para F3,La Figura 5.6 reveló orden temporal en las temperaturas,D9
+C2,Se agregó una verificación con partición ordenada para F3,La Figura 5.8 reveló orden temporal y la concentración de HDF en un régimen térmico,D9
 C3,Se descartó la regresión de vida útil remanente que sugiere la ficha UCI (tarea Regression),No hay identificador de máquina o herramienta ni etiqueta de vida útil,D7
 C4,Se reemplazó la exactitud por PR-AUC y recall como métricas principales,La línea base constante alcanza una exactitud cercana al 97 %,D10
 C5,Materiales de la evaluación movidos de docs/ en la raíz a sumativa1/docs/; notebook nombrado sin tilde (F1_Definicion),Una carpeta autocontenida por evaluación y nombres sin tildes,D2
