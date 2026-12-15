@@ -1,0 +1,7 @@
+Enfoque,Usa la etiqueta disponible,Responde a la pregunta analítica,Evaluación posible con estos datos,Interpretabilidad,Decisión
+A. Supervisado: clasificación binaria de Machine failure,Sí,Sí: responde directamente,"Sí: PR-AUC, recall y F1 sobre etiquetas reales","Alta (importancias, reglas)",Seleccionado
+B. Supervisado: clasificación multietiqueta de los 5 modos,Sí,Parcial: explica el tipo de falla,Débil: TWF 46 y RNF 19 casos,Alta,"Complementario (interpretación, F4)"
+C. No supervisado: detección de anomalías,No,Indirecta: anomalía ≠ falla (Tabla 7.2),Solo a posteriori con la etiqueta,Media,Descartado como enfoque principal
+D. No supervisado: clustering de condiciones,No,"No: describe regímenes, no predice",Sin criterio externo de éxito,Media,Descartado (posible apoyo exploratorio)
+E. Aprendizaje por refuerzo (política de mantenimiento),No aplica,No: no hay acciones ni recompensa,Requeriría un simulador de la planta,Baja,Descartado
+F. Supervisado: regresión de desgaste o vida útil remanente,Parcial,No: sin unidad identificada ni RUL,Sin etiqueta de RUL; el desgaste es un predictor,Alta,Descartado

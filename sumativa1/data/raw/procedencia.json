@@ -1,0 +1,35 @@
+{
+  "dataset": "AI4I 2020 Predictive Maintenance Dataset",
+  "uci_id": 601,
+  "repository_url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset",
+  "data_url": "https://archive.ics.uci.edu/static/public/601/data.csv",
+  "dataset_doi": "https://doi.org/10.24432/C5HS5C",
+  "licencia": "CC BY 4.0",
+  "articulo_de_origen": {
+    "autor": "S. Matzka",
+    "titulo": "Explainable Artificial Intelligence for Predictive Maintenance Applications",
+    "evento": "International Conference on Artificial Intelligence for Industries",
+    "anio": 2020,
+    "doi": "10.1109/AI4I49448.2020.00023"
+  },
+  "obtenido_con": "ucimlrepo.fetch_ucirepo(id=601)",
+  "fecha_consulta": "2026-12-15",
+  "archivos": {
+    "ai4i2020.csv": {
+      "sha256": "9724b2eb4479a21bf4c3266bcc68ac60a96de4453a5642dc8f4304362728c966",
+      "bytes": 513889
+    },
+    "variables.csv": {
+      "sha256": "490c15dbbccd22d4d61a2b9180d51671b84fccfe0dea1e4cfcadb55b0e3c0193",
+      "bytes": 505
+    },
+    "metadata.json": {
+      "sha256": "ab5b7554efba81aa75953ef2fe60cf3449612e8c579518fde43d9d28886e1b44",
+      "bytes": 4737
+    }
+  },
+  "forma_csv": [
+    10000,
+    14
+  ]
+}

@@ -1,0 +1,4 @@
+Fase,Etapa KDD,Trabajo previsto,Se apoya en
+F2,Preprocesamiento y transformación,"Variables derivadas (ΔT, potencia, desgaste × torque), tratamiento del desbalance (ponderación de clases o remuestreo dentro de la validación cruzada)",Tablas 5.4–5.6
+F3,Minería (modelamiento),"Comparar regresión logística, árboles y ensambles con StratifiedKFold; contrastar con partición ordenada por UID",Tablas 8.2–8.4
+F4,Interpretación y evaluación,"PR-AUC y recall en prueba, ajuste del umbral según costos, importancia de variables y errores por modo de falla",Tablas 5.2 y 9.1

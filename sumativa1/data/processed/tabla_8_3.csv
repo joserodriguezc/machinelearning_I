@@ -1,0 +1,7 @@
+Columna transformada,Media (entrenamiento),Desv. estándar (entrenamiento),Media (prueba)
+Type,0.495,0.669,0.522
+Air temperature,0.0,1.0,-0.001
+Process temperature,0.0,1.0,-0.002
+Rotational speed,0.0,1.0,-0.016
+Torque,-0.0,1.0,-0.008
+Tool wear,-0.0,1.0,0.021

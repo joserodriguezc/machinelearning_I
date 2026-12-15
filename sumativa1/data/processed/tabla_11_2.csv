@@ -1,0 +1,37 @@
+Cifra,Esperado,Obtenido,Estado
+n_filas,10000,10000,OK
+n_columnas,14,14,OK
+faltantes,0,0,OK
+duplicados,0,0,OK
+product_id_unicos,10000,10000,OK
+n_fallas,339,339,OK
+n_sin_falla,9661,9661,OK
+tasa_falla,0.0339,0.0339,OK
+razon_desbalance,28.5,28.5,OK
+exactitud_mayoritaria,0.9661,0.9661,OK
+fallas_sin_modo,9,9,OK
+rnf_sin_falla,18,18,OK
+multimodo,24,24,OK
+concordancia_HDF,1.0,1.0,OK
+concordancia_PWF,1.0,1.0,OK
+concordancia_OSF,1.0,1.0,OK
+autocorr_aire,0.9994,0.9994,OK
+autocorr_desgaste,0.9306,0.9306,OK
+fallas_no_atipicas,0.7876,0.7876,OK
+atipicos_sin_falla,0.0401,0.0401,OK
+base_exactitud,0.966,0.966,OK
+base_pr_auc,0.034,0.034,OK
+ventana_registros,0.16,0.16,OK
+ventana_fallas,0.4484,0.4484,OK
+ventana_hdf,114,114,OK
+ventana_dT,8.7,8.699999999999989,OK
+fuera_dT,10.2,10.199999999999989,OK
+falsas_alarmas,387,387,OK
+fallas_omitidas,267,267,OK
+n_train,8000,8000,OK
+n_test,2000,2000,OK
+fallas_test,68,68,OK
+tasa_max_tramo,"{'Rotational speed': 16.5, 'Torque': 18.5, 'Tool wear': 12.9}","{'Rotational speed': 16.5, 'Torque': 18.5, 'Tool wear': 12.9}",OK
+tasas_bajo_1pct_centro,velocidad y torque < 1 %,"{'Rotational speed': 0.4, 'Torque': 0.2}",OK
+modos,"{'TWF': 46, 'HDF': 115, 'PWF': 95, 'OSF': 98, 'RNF': 19}","{'TWF': 46, 'HDF': 115, 'PWF': 95, 'OSF': 98, 'RNF': 19}",OK
+sha256_ai4i2020,9724b2eb4479a21b,9724b2eb4479a21b,OK
