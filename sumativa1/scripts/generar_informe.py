@@ -165,8 +165,25 @@ CONT = {"tabla": 0, "figura": 0}
 CLAVES: dict[str, str] = {}
 
 
-def _runs(p, texto, tam=None, color=None):
+# Extranjerismos que van en cursiva y nombres de clases de scikit-learn que van como código, aunque el texto
+# venga de las tablas del notebook sin marcas.
+_EXTRANJERISMOS = re.compile(r"(?<![\w-])(recall|Recall|accuracy|clustering|Target|Regression|commits?|Commit)(?![\w-])")
+_CLASES = re.compile(r"(?<![\w`])(Pipeline|StratifiedKFold|ColumnTransformer)(?![\w`])")
+
+
+def _marcar(texto):
+    partes = re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)", texto)
+    for i, parte in enumerate(partes):
+        if parte and not parte.startswith(("*", "`")):
+            parte = _EXTRANJERISMOS.sub(r"*\1*", parte)
+            partes[i] = _CLASES.sub(r"`\1`", parte)
+    return "".join(partes)
+
+
+def _runs(p, texto, tam=None, color=None, marcar=True):
     # Interpreta **negrita**, *cursiva* y `código` en el texto.
+    if marcar:
+        texto = _marcar(texto)
     for parte in re.split(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)", texto):
         if not parte:
             continue
@@ -368,10 +385,10 @@ def ref(texto):
     p = doc.add_paragraph()
     p.paragraph_format.left_indent = Cm(1.27)
     p.paragraph_format.first_line_indent = Cm(-1.27)
-    p.paragraph_format.space_after = Pt(4)
+    p.paragraph_format.space_after = Pt(2)
     p.paragraph_format.line_spacing = 1.0
     p.alignment = WD_ALIGN_PARAGRAPH.LEFT
-    _runs(p, texto)
+    _runs(p, texto, marcar=False)
 
 
 NB = "notebook `F1_Definicion.ipynb`"
@@ -668,7 +685,7 @@ figura("fig_7_1.png", "Fallas frente a procesos atípicos según la regla de 1,5
        ancho=12.5, clave="atipicos")
 h2("7.4 Justificación del descarte")
 viñetas([
-    "**No supervisado (detección de anomalías o clustering).** Desperdicia la etiqueta observada, que es la información más "
+    "**No supervisado (detección de anomalías o agrupamiento).** Desperdicia la etiqueta observada, que es la información más "
     "valiosa del conjunto, y optimiza un criterio (rareza o similitud) que no coincide con el objetivo ([[F:atipicos]]). Se "
     "conserva como herramienta exploratoria y como alternativa si en una planta real no hubiera etiquetas.",
     "**Por refuerzo.** Decidir cuándo intervenir es un problema secuencial, pero el conjunto no registra acciones, costos ni "
@@ -713,20 +730,18 @@ t103 = leer("10.3")
 tabla(t103, "Correspondencia entre los apartados del informe, el notebook y el repositorio",
       f"Las rutas son relativas a la carpeta `sumativa1/` del repositorio. Elaboración propia con el {NB}, Tabla 10.3.",
       anchos=[4.6, 4.8, 7.1], tam=9, clave="correspondencia")
-try:
-    log = subprocess.run(["git", "log", "--reverse", "--format=%ad|%s", "--date=short", "main~0^..HEAD"],
-                         cwd=BASE.parent, capture_output=True, text=True, encoding="utf-8", check=True).stdout
-    filas = [l.split("|", 1) for l in log.strip().splitlines() if "|" in l]
-    if not filas:
-        raise ValueError
-except Exception:
-    log = subprocess.run(["git", "log", "--reverse", "--format=%ad|%s", "--date=short"], cwd=BASE.parent,
-                         capture_output=True, text=True, encoding="utf-8").stdout
-    filas = [l.split("|", 1) for l in log.strip().splitlines() if "|" in l]
-filas.append(["2026-12-15", "docs(sumativa1): informe MCDI504_S1_1_GRUPO10 (DOCX y PDF) y README"])
+# Commits sin merges; el último registro es el commit que incorpora esta versión del informe (se agrega si aún no
+# existe, para que la tabla coincida con el historial una vez hecho el commit).
+COMMIT_FINAL = ("2026-12-17", "docs(sumativa1): cursiva en extranjerismos y nombres de clases en el informe")
+log = subprocess.run(["git", "log", "--reverse", "--no-merges", "--format=%ad|%s", "--date=short"], cwd=BASE.parent,
+                     capture_output=True, text=True, encoding="utf-8").stdout
+filas = [l.split("|", 1) for l in log.strip().splitlines() if "|" in l]
+if not filas or filas[-1][1] != COMMIT_FINAL[1]:
+    filas.append(list(COMMIT_FINAL))
 tabla(pd.DataFrame(filas, columns=["Fecha", "Commit (mensaje)"]),
       "Historial de cambios del repositorio durante la Fase 1",
-      "El último registro corresponde al commit que incorpora este informe. Fuente: historial de Git del repositorio.",
+      "El último registro corresponde al commit que incorpora esta versión del informe. La rama `feat/sumativa1` se integró "
+      "a `main` mediante la solicitud de fusión #1. Fuente: historial de Git del repositorio.",
       anchos=[2.6, 13.9], tam=9, clave="historial")
 
 # =========================================================================== IX. CONCLUSIONES
